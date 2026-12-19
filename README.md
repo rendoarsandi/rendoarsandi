@@ -12,10 +12,10 @@
 > **Currently Private**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Commits-1%2C736-blue?style=for-the-badge&logo=git&logoColor=white" alt="Commits" />
-  <img src="https://img.shields.io/badge/Lines_of_Go-223.3k-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Lines of Go" />
-  <img src="https://img.shields.io/badge/Go_Files-477-4B8BBE?style=for-the-badge&logo=files&logoColor=white" alt="Go Files" />
-  <img src="https://img.shields.io/badge/Test_Cases-1476_Passing-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Tests" />
+  <img src="https://img.shields.io/badge/Commits-1%2C749-blue?style=for-the-badge&logo=git&logoColor=white" alt="Commits" />
+  <img src="https://img.shields.io/badge/Lines_of_Go-201.2k-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Lines of Go" />
+  <img src="https://img.shields.io/badge/Go_Files-444-4B8BBE?style=for-the-badge&logo=files&logoColor=white" alt="Go Files" />
+  <img src="https://img.shields.io/badge/Test_Cases-1338_Passing-success?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Tests" />
 </p>
 
 A high-concurrency bot built in **Go** that trades decentralized prediction markets (Polymarket / Polygon) autonomously:
